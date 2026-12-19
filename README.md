@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # p2p_chat_app
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Offline-Messaging-App
+This application is used to communicate two devices without Internet.
+>>>>>>> a707aa7a90fbc34d720e9e0fb6d6b4435f6cd224
