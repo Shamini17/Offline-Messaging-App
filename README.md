@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# p2p_chat_app
+# Offline Messaging App
 
 A new Flutter project.
 
